@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+﻿import { useState, useEffect } from "react";
 import StaffAccounts from "./StaffAccounts";
 import Students from "./Students";
 import Academics from "./Academics";
@@ -7,7 +7,7 @@ import Assessments from "./Assessments";
 import Results from "./Results";
 import Dashboard from "./Dashboard";
 
-const API = (import.meta.env.VITE_API_URL?.replace(/\/+$/, ' ').VITE_API_URL || "http://localhost:5000") + "/api";
+const API = (import.meta.env.VITE_API_URL?.replace(/\/+$/, ' ').VITE_API_URL || "https://student-management-system-srhf.onrender.com") + "/api";
 
 function loadSavedUser() {
   try {
