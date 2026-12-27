@@ -7,7 +7,7 @@ import Assessments from "./Assessments";
 import Results from "./Results";
 import Dashboard from "./Dashboard";
 
-const API = (import.meta.env.VITE_API_URL || "http://localhost:5000") + "/api";
+const API = (import.meta.env.VITE_API_URL?.replace(/\/+$/, ' ').VITE_API_URL || "http://localhost:5000") + "/api";
 
 function loadSavedUser() {
   try {

@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-const API = (import.meta.env.VITE_API_URL || "http://localhost:5000") + "/api";
+const API = (import.meta.env.VITE_API_URL?.replace(/\/+$/, ' ').VITE_API_URL || "http://localhost:5000") + "/api";
 
 async function request(token, path, method = "GET", body) {
   const response = await fetch(API + path, {

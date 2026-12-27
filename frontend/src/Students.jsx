@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-const API = (import.meta.env.VITE_API_URL || "http://localhost:5000") + "/api";
+const API = (import.meta.env.VITE_API_URL?.replace(/\/+$/, ' ').VITE_API_URL || "http://localhost:5000") + "/api";
 
 const EMPTY = {
   first_name: "",
